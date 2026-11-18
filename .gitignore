@@ -24,3 +24,7 @@ dist/
 # make start artifacts
 .myphotos.pid
 myphotos.log
+node_modules
+
+.env
+.vscode/
