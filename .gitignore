@@ -26,5 +26,4 @@ dist/
 myphotos.log
 node_modules
 
-.env
-.vscode/
+config.bat
